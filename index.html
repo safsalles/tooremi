@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Tooremi: joguinhos feitos a 16 patas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A Tooremi é um estúdio pequenininho de joguinhos de todo tipo.">
+<meta property="og:title" content="Tooremi, feito a 16 patas">
+<meta property="og:description" content="Um estúdio pequenininho de joguinhos de todo tipo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tooremi.com.br/">
+<meta property="og:image" content="https://tooremi.com.br/marca/capa.png">
+<meta name="theme-color" content="#17161c">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.capa{padding-top:0;overflow:hidden}
+.palco{display:grid;grid-template-columns:1fr minmax(0,620px) 1fr;gap:clamp(12px,2.5vw,36px);align-items:center;padding:clamp(28px,5vw,64px) 0 0;text-align:center}
+.par{display:flex;gap:4px;justify-content:center;align-items:end;margin-top:34px}
+.par img{width:min(50%,122px)}
+.par img:first-child{transform:rotate(-3deg)}.par img:last-child{transform:rotate(3deg)}
+h1 img{width:100%}
+.palco .mao{font-size:clamp(34px,4.6vw,56px);margin:2px 0 0;max-width:none}
+.fala{text-align:center;margin-top:22px}
+.fala p{font-size:20px;margin:0 auto}
+.fala .acts{justify-content:center}
+.destaque{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);margin-top:32px;background:var(--bloco);border-radius:20px;overflow:hidden;box-shadow:inset 0 -9px #0006}
+.destaque video{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.destaque>div{padding:clamp(22px,3vw,40px) clamp(20px,3vw,40px) clamp(32px,3.6vw,48px);align-self:center}
+.destaque h3{font-size:clamp(28px,3vw,37px)}
+.fase{color:var(--amarelo);font-weight:700;margin:0 0 8px}
+.proximo{display:flex;align-items:center;gap:clamp(18px,3vw,40px);margin-top:20px;padding:24px clamp(20px,3vw,40px) 32px;background:var(--laranja);color:#1f1206;border-radius:20px;box-shadow:inset 0 -9px #0003}
+.proximo img{width:112px;flex:none}
+.proximo p{margin-top:6px}
+.nomes{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:20px;overflow:hidden}
+.nomes li{padding:26px 20px 34px;box-shadow:inset 0 -10px #0003;text-align:center}
+.nomes b{display:block;font:400 clamp(50px,6.6vw,84px)/1 "Lilita One","Arial Black",sans-serif}
+.nomes img{height:138px;margin:12px auto 14px}
+.nomes p{margin:4px auto 0;line-height:1.35}
+.redes{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+@media(max-width:900px){.palco{grid-template-columns:1fr 1fr}.palco>div:nth-child(2){grid-column:1/-1;grid-row:1}.par{margin-top:0}.destaque{grid-template-columns:minmax(0,1fr)}.nomes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fala p{font-size:18px}.proximo{align-items:start}.proximo img{width:78px}.nomes li{padding:20px 12px 28px}.nomes img{height:104px}}
+</style>
+</head>
+<body>
+<header class="muro band capa"><div class="in">
+<nav>
+<a class="logo" href="#inicio"><img src="marca/icone.png" alt="" width="44" height="44">Tooremi</a>
+<a class="sec" href="#projetos" data-en="Projects">Projetos</a>
+<a class="sec" href="#nome" data-en="The name">O nome</a>
+<a class="sec" href="#redes" data-en="Follow">Redes</a>
+<button id="lingua" class="line" type="button" lang="en">English</button>
+</nav>
+<div class="palco" id="inicio">
+<div class="par"><img src="marca/toy.svg" alt="Toy"><img src="marca/noob.svg" alt="Noob"></div>
+<div><h1><img src="marca/logo.svg" alt="Tooremi" width="750" height="210"></h1><p class="mao" data-en="made by 16 paws">feito a 16 patas</p></div>
+<div class="par"><img src="marca/rex.svg" alt="Rex"><img src="marca/mike.svg" alt="Mike"></div>
+</div>
+<div class="fala"><p data-en="Tooremi is a tiny studio making little games of every kind.">A Tooremi é um estúdio pequenininho de joguinhos de todo tipo.</p>
+<div class="acts"><a class="btn go" href="#projetos" data-en="See the projects">Ver os projetos</a></div></div>
+</div></header>
+
+<main>
+<section class="band" id="projetos"><div class="in">
+<h2 data-en="What we are making">O que estamos fazendo</h2>
+<article class="destaque">
+<video id="v" muted loop playsinline preload="metadata" poster="digimon/midia/chefe.jpg" src="digimon/midia/chefe.mp4" aria-label="Digimon World 2003"></video>
+<div><p class="fase" data-en="Fan mod, in testing">Mod de fã, em teste</p>
+<h3 data-en="Digimon World 2003 Remastered">Digimon World 2003 Remasterizado</h3>
+<p data-en="The PlayStation classic on PC, with HD maps, a crest that picks your partner and duels against Mega bosses.">O clássico do PlayStation no PC, com mapas em HD, um brasão que escolhe o seu parceiro e duelos contra chefes Mega.</p>
+<div class="acts"><a class="btn go" href="digimon/" data-en="Open the project page">Abrir a página do projeto</a></div></div>
+</article>
+<article class="proximo"><img src="marca/rex.svg" alt="">
+<div><h3 data-en="Our own games">Joguinhos nossos</h3><p data-en="Games created from scratch are on the way. When the first one can be played, it shows up here.">Jogos criados do zero estão a caminho. Quando o primeiro der para jogar, ele aparece aqui.</p></div></article>
+</div></section>
+
+<section class="band claro" id="nome"><div class="in">
+<h2 data-en="Four dogs hide in the name">Tem quatro cachorros escondidos no nome</h2>
+<ul class="nomes">
+<li style="background:#2a2933;color:#fff8e4"><b>TO</b><img src="marca/toy.svg" alt=""><h3>Toy</h3><p data-en="Black and white fox terrier mutt. A bit cross.">Fox paulistinha vira-lata. Meio bravo.</p></li>
+<li style="background:#ffc928"><b>O</b><img src="marca/noob.svg" alt=""><h3>Noob</h3><p data-en="Golden retriever. Happy.">Golden. Feliz.</p></li>
+<li style="background:#f5822a"><b>RE</b><img src="marca/rex.svg" alt=""><h3>Rex</h3><p data-en="Beagle. Grumpy.">Beagle. Ranzinza.</p></li>
+<li style="background:#fbe7a1"><b>MI</b><img src="marca/mike.svg" alt=""><h3>Mike</h3><p data-en="Yellow labrador. Happy too.">Labrador. Feliz também.</p></li>
+</ul>
+</div></section>
+
+<section class="band" id="apoiar"><div class="in">
+<h2 data-en="Want to support Tooremi?">Quer apoiar a Tooremi?</h2>
+<p data-en="A coffee will help pay for the hours behind our own games. The support page opens soon.">Um café vai ajudar a pagar as horas dos nossos jogos próprios. A página de apoio abre em breve.</p>
+<!-- quando a página existir, trocar "abre em breve" e ligar o botão:
+<div class="acts"><a class="btn go" href="ENDERECO">Buy me a coffee</a></div> -->
+</div></section>
+</main>
+
+<footer class="muro band" id="redes"><div class="in">
+<h2 data-en="Follow along">Acompanhe</h2>
+<ul class="redes">
+<li><a class="btn" href="https://www.youtube.com/@tooremi">YouTube</a></li>
+<li><a class="btn" href="https://tooremi.itch.io/">itch.io</a></li>
+<li><a class="btn" href="https://www.instagram.com/tooremi_/">Instagram</a></li>
+<li><a class="btn" href="https://www.tiktok.com/@tooremi_">TikTok</a></li>
+<li><a class="btn" href="https://x.com/tooremi_">Twitter</a></li>
+</ul>
+</div></footer>
+<script>
+{
+let en=false;const T=[...document.querySelectorAll('[data-en]')],b=document.getElementById('lingua'),v=document.getElementById('v');
+T.forEach(e=>e.dataset.pt=e.textContent);
+const texto=()=>{document.documentElement.lang=en?'en':'pt-BR';T.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);b.textContent=en?'Português':'English';b.lang=en?'pt-BR':'en'};
+try{const s=localStorage.getItem('lingua');en=s?s==='en':!/^pt/i.test(navigator.language)}catch{}
+b.onclick=()=>{en=!en;try{localStorage.setItem('lingua',en?'en':'pt')}catch{}texto()};texto();
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)v.controls=true;
+else new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{v.controls=true}):v.pause(),{threshold:.3}).observe(v);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Digimon World 2003 Remasterizado, por Tooremi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Digimon World 2003 Remasterizado é um mod de fã da Tooremi para jogar Digimon World 2003 (Digimon World 3) no PC, com mapas em HD, brasões, parceiros novos e chefes Mega.">
+<meta property="og:title" content="Digimon World 2003 Remasterizado, por Tooremi">
+<meta property="og:description" content="Mod de fã para PC. Mapas em HD, teste de brasão, três parceiros novos e duelos contra chefes Mega.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tooremi.com.br/digimon/">
+<meta property="og:image" content="https://tooremi.com.br/digimon/midia/chefe.jpg">
+<meta name="theme-color" content="#17161c">
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="../estilo.css">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(16px,3vw,40px)}
+.hero p{font-size:18px}
+.cmp{position:relative;border:7px solid var(--creme);border-radius:18px;overflow:hidden;background:#000;line-height:0}
+.cmp canvas{width:100%;aspect-ratio:4/3}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp:has(input:focus-visible){outline:3px solid var(--laranja);outline-offset:3px}
+.cmp b{position:absolute;top:12px;padding:6px 11px;border-radius:8px;background:var(--preto);color:var(--creme);font-size:15px;line-height:1.3;pointer-events:none}
+.cmp b:nth-of-type(1){left:12px}.cmp b:nth-of-type(2){right:12px;background:var(--amarelo);color:var(--preto)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tabs button{background:#3b3846;color:var(--creme)}
+.tabs button[aria-pressed=true]{background:var(--amarelo);color:var(--preto)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,30px);margin-top:34px}
+figure{margin:0;background:var(--bloco);border-radius:18px;overflow:hidden;box-shadow:inset 0 -8px #0006}
+video{width:100%;aspect-ratio:16/9;background:#000}
+figcaption{padding:20px 24px 32px}
+figcaption p{margin-top:8px;color:var(--suave)}
+.crests{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 14px;margin-top:34px;text-align:center}
+.crests img{width:min(100%,148px);height:auto;margin:auto}
+.crests h3{margin-top:12px;font-size:23px}
+.crests p{margin:4px auto 0;font-size:15.5px;line-height:1.35}
+.crests .x img{filter:brightness(0) opacity(.8)}
+ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ol li{padding:18px 20px 28px;border-radius:16px;background:var(--amarelo);color:var(--preto);box-shadow:inset 0 -8px #0003}
+ol li:nth-child(3n+2){background:var(--laranja)}ol li:nth-child(3n){background:var(--manteiga)}
+ol strong{display:block;margin:4px 0;font:400 25px/1.1 "Lilita One","Arial Black",sans-serif}
+ol span{display:block;font-size:15.5px}
+.now{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,44px);margin-top:28px}
+.now ul{margin:12px 0 0;padding:0;list-style:none}
+.now li{padding:9px 0;border-top:1px solid var(--linha)}
+.now>div:nth-child(1) h3{color:var(--amarelo)}.now>div:nth-child(2) h3{color:var(--laranja)}.now>div:nth-child(3) h3{color:var(--manteiga)}
+dl{margin:26px 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);border-top:1px solid var(--linha)}
+dt,dd{margin:0;padding:16px 0;border-bottom:1px solid var(--linha)}
+dt{font-weight:700;padding-right:20px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.crests{grid-template-columns:repeat(4,minmax(0,1fr))}ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.duo,.now,dl{grid-template-columns:minmax(0,1fr)}.crests{grid-template-columns:repeat(2,minmax(0,1fr))}ol{grid-template-columns:minmax(0,1fr)}dt{border:0;padding-bottom:0}dd{padding-top:4px}}
+</style>
+</head>
+<body>
+<header class="muro band" style="padding-top:0">
+<nav class="in">
+<a class="logo" href="../"><img src="../marca/icone.png" alt="" width="44" height="44">Tooremi</a>
+<a class="sec" href="#novidades" data-en="What's new">Novidades</a>
+<a class="sec" href="#duelos" data-en="Duels">Duelos</a>
+<a class="sec" href="#andamento" data-en="Progress">Andamento</a>
+<button id="lingua" class="line" type="button" lang="en">English</button>
+</nav>
+<div class="hero in" id="inicio">
+<div>
+<h1 data-en="Digimon World 2003 Remastered">Digimon World 2003 Remasterizado</h1>
+<p data-en="A fan mod by Tooremi to play on PC the game Americans know as Digimon World 3. Maps, characters and effects in high definition, and a new way to begin: your crest picks your partner.">Um mod de fã da Tooremi para jogar no PC o jogo que os americanos conhecem como Digimon World 3. Mapas, personagens e efeitos em alta definição, e um começo novo: o seu brasão escolhe o seu parceiro.</p>
+<div class="acts"><a class="btn go" href="#novidades" data-en="See it in motion">Ver em movimento</a><a class="btn line" href="#andamento" data-en="When can I play?">Quando dá para jogar?</a></div>
+</div>
+<div>
+<div class="cmp"><canvas id="tela" width="720" height="540"></canvas><b data-en="Before">Antes</b><b data-en="After">Depois</b>
+<input id="corte" type="range" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois" data-en-label="Drag to compare before and after"></div>
+<div class="tabs" id="cenas">
+<button type="button" data-v="cidade" aria-pressed="true" data-en="City">Cidade</button>
+<button type="button" data-v="parque" aria-pressed="false" data-en="Park">Parque</button>
+<button type="button" data-v="torre" aria-pressed="false" data-en="Windmills">Cata-ventos</button>
+<button type="button" data-v="neve" aria-pressed="false" data-en="Snow">Neve</button>
+<button type="button" id="pausa">Pausar</button>
+</div>
+<p style="font-size:15.5px" data-en="Drag across the picture. The same walk, recorded in the port without the mod and in the port with it.">Arraste sobre a imagem. É o mesmo passeio, gravado no port sem o mod e com o mod.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="band" id="novidades"><div class="in">
+<h2 data-en="What changes when you play">O que muda na hora de jogar</h2>
+<div class="duo">
+<figure><video id="v1" controls muted loop playsinline preload="none" poster="midia/brasao.jpg" src="midia/brasao.mp4"></video><figcaption><h3 data-en="Five questions, one crest">Cinco perguntas, um brasão</h3><p data-en="A personality test opens the adventure. The crest you earn sets the digivice colour, gives you a small gift for the whole game and decides which Digimon starts with you.">Um teste de personalidade abre a aventura. O brasão que sai dele dá a cor do digivice, um presente que vale o jogo todo e o Digimon que começa com você.</p></figcaption></figure>
+<figure><video id="v2" controls muted loop playsinline preload="none" poster="midia/carta.jpg" src="midia/carta.mp4"></video><figcaption><h3 data-en="Swipe a card, power up your partner">Passe a carta, fortaleça o parceiro</h3><p data-en="As in the anime's third season, a card from the card game slides through the digivice in mid-battle and gives your Digimon strength. This is a preview of the animation: cards do not work in battle yet.">Como na terceira temporada do anime, a carta do jogo de cartas passa pelo digivice no meio da luta e dá força ao seu Digimon. É uma prévia da animação: as cartas ainda não funcionam na batalha.</p></figcaption></figure>
+<figure><video id="v3" controls muted loop playsinline preload="none" poster="midia/dados.jpg" src="midia/dados.mp4"></video><figcaption><h3 data-en="Defeated Digimon turn into data">Quem perde vira dados</h3><p data-en="Wild Digimon break into data and your partner absorbs them, as in the anime's third season. The more EXP they are worth, the more squares fly.">O Digimon selvagem se desfaz e o seu parceiro absorve os dados, como na terceira temporada do anime. Quanto mais EXP ele vale, mais quadradinhos voam.</p></figcaption></figure>
+<figure><video id="v4" controls muted loop playsinline preload="none" poster="midia/chefe.jpg" src="midia/chefe.mp4"></video><figcaption><h3 data-en="One partner, and the rest are earned">Um parceiro só, o resto se conquista</h3><p data-en="You begin with one Digimon. Each of the others must be won in a one-on-one duel against a Mega boss.">Você começa com um Digimon. Cada um dos outros precisa ser ganho em um duelo, um contra um, com um chefe na fase Mega.</p></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band claro" id="brasoes"><div class="in">
+<h2 data-en="Eight crests, and two nobody tells you how to get">Oito brasões, e dois que ninguém conta como pegar</h2>
+<div class="crests" id="lista"></div>
+</div></section>
+
+<section class="band muro" id="duelos"><div class="in">
+<h2 data-en="Each boss accepts a single challenger">Cada chefe aceita um único desafiante</h2>
+<p data-en="The duels form a wheel: the Digimon you win now is the one the next boss will face. No swapping, no running away, level 20 at least. DemiDevimon, Betamon and Hagurumon join the eight partners of the original game.">Os duelos formam uma roda: o Digimon que você ganha agora é o que o próximo chefe aceita enfrentar. Sem trocar, sem fugir e com nível 20 no mínimo. DemiDevimon, Betamon e Hagurumon se juntam aos oito parceiros do jogo original.</p>
+<ol id="roda"></ol>
+</div></section>
+
+<section class="band" id="andamento"><div class="in">
+<h2 data-en="Playable here, not released yet">Já roda por aqui, ainda não foi lançado</h2>
+<div class="now">
+<div><h3 data-en="Done and played">Pronto e jogado</h3><ul>
+<li data-en="237 maps in high definition">237 mapas em alta definição</li><li data-en="Characters, balloons and effects in finer pixels">Personagens, balões e efeitos em pixel mais fino</li><li data-en="Battle scenery and textures in HD">Cenários e texturas de luta em HD</li><li data-en="Crest test, digivice menu with SAVE and data absorption">Teste de brasão, menu no digivice com SAVE e absorção de dados</li><li data-en="Volume, fast-forward, quick save and load">Volume, acelerar, salvar e carregar na hora</li></ul></div>
+<div><h3 data-en="In testing">Em teste</h3><ul>
+<li data-en="DemiDevimon, Betamon and Hagurumon as partners">DemiDevimon, Betamon e Hagurumon como parceiros</li><li data-en="The eleven duels against Mega bosses">Os onze duelos contra chefes Mega</li></ul></div>
+<div><h3 data-en="Next">Depois</h3><ul>
+<li data-en="An installer that works from your own disc">Um instalador que trabalhe a partir do seu disco</li><li data-en="Cards from the card game powering up your partner in battle">Cartas do jogo que dão força ao parceiro na luta</li><li data-en="New games of our own">Jogos novos, criados do zero</li></ul></div>
+</div>
+</div></section>
+
+<section class="band claro" id="duvidas"><div class="in">
+<h2 data-en="Before you ask">Antes que você pergunte</h2>
+<dl>
+<dt data-en="Will it cost anything?">Vai ser pago?</dt><dd data-en="No. The mod will be free for everyone.">Não. O mod será gratuito para todo mundo.</dd>
+<dt data-en="Do I need the game?">Preciso ter o jogo?</dt><dd data-en="Yes. You need your own copy of the European PlayStation disc, Digimon World 2003. The American edition, Digimon World 3, does not work with this port. No game file is shared here.">Sim. É preciso ter a sua cópia do disco europeu de PlayStation, Digimon World 2003. A edição americana, Digimon World 3, não funciona neste port. Nenhum arquivo do jogo é distribuído aqui.</dd>
+<dt data-en="Does it run in an emulator?">Roda em emulador?</dt><dd data-en="No. It runs as a Windows program, on top of the native port by Feerdus95.">Não. Ele roda como programa de Windows, em cima do port nativo de Feerdus95.</dd>
+<dt data-en="How were the HD images made?">Como as imagens em HD foram feitas?</dt><dd data-en="Maps and battle textures were enlarged from the original art with an AI upscaler (Real-ESRGAN), then corrected seam by seam. Characters kept their pixel art, only with smaller pixels.">Os mapas e as texturas de luta foram ampliados da arte original com inteligência artificial (Real-ESRGAN) e depois tiveram as emendas corrigidas. Os personagens continuam em pixel art, só que com pixel menor.</dd>
+<dt data-en="Did the difficulty change?">A dificuldade mudou?</dt><dd data-en="Yes, upwards. You start with one partner and the EXP is the original one.">Mudou, para cima. Você começa com um parceiro só e a EXP é a do jogo original.</dd>
+</dl>
+</div></section>
+</main>
+
+<footer class="band muro"><div class="in">
+<p class="mao" data-en="Tooremi, made by 16 paws">Tooremi, feito a 16 patas</p>
+<p><span data-en="Built on the">Feito sobre o</span> <a href="https://github.com/Feerdus95/dw3-native-port">dw3-native-port</a><span data-en=", by Feerdus95, and on the">, de Feerdus95, e sobre o</span> <a href="https://github.com/ReGame-Labs/dw3_decomp">dw3_decomp</a><span data-en=", by ReGame-Labs, both under the MIT license. Without them this mod would not exist.">, da ReGame-Labs, os dois com licença MIT. Sem eles este mod não existiria.</span></p>
+<p data-en="A fan project with no ties to Bandai, Bandai Namco or Toei Animation, and not endorsed by them. Digimon and Digimon World belong to their owners. The images show the game only to illustrate the mod.">Projeto de fã, sem ligação com a Bandai, a Bandai Namco ou a Toei Animation e sem o aval delas. Digimon e Digimon World pertencem aos seus donos. As imagens mostram o jogo só para ilustrar o mod.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const B=[['coragem','Coragem','Courage','Ataque 12% maior','Attack up 12%'],['amizade','Amizade','Friendship','Digievolui 25% mais rápido','Digivolves 25% sooner'],['amor','Amor','Love','Curas 30% maiores','Healing up 30%'],['conhecimento','Conhecimento','Knowledge','EXP 15% maior','EXP up 15%'],['sinceridade','Sinceridade','Sincerity','Metade dos efeitos ruins','Half as many bad effects'],['confianca','Confiança','Reliability','Defesa 12% maior','Defense up 12%'],['esperanca','Esperança','Hope','Levanta com 1 HP, uma vez por luta','Gets up with 1 HP, once a battle'],['luz','Luz','Light','Espírito 20% maior','Spirit up 20%'],['milagre','Secreto','Secret','',''],['destino','Secreto','Secret','','']];
+const R=[['Agumon / Guilmon','Cannondramon','Monmon'],['Monmon','Sakuyamon','Renamon'],['Renamon','HiAndromon','Hagurumon'],['Hagurumon','GuardiAngemon / MetalSeadramon','Kotemon / Betamon'],['Kotemon / Betamon','Marsmon','Kumamon'],['Kumamon','Imperialdramon','Veemon'],['Veemon','Seraphimon','Patamon'],['Patamon','MaloMyotismon','DemiDevimon'],['DemiDevimon','WarGreymon / Gallantmon','Agumon / Guilmon']];
+let en=false,run=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=[...document.querySelectorAll('[data-en]')]; T.forEach(e=>e.dataset.pt=e.textContent);
+const rotulo=$('corte').getAttribute('aria-label');
+function texto(){
+  document.documentElement.lang=en?'en':'pt-BR';
+  T.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);
+  $('corte').setAttribute('aria-label',en?$('corte').dataset.enLabel:rotulo);
+  $('lingua').textContent=en?'Português':'English'; $('lingua').lang=en?'pt-BR':'en';
+  $('pausa').textContent=run?(en?'Pause':'Pausar'):(en?'Play':'Tocar');
+  $('lista').innerHTML=B.map((b,i)=>`<div${i>7?' class="x"':''}><img src="midia/${b[0]}.webp" width="262" height="516" loading="lazy" alt=""><h3>${b[en?2:1]}</h3><p>${b[en?4:3]}</p></div>`).join('');
+  $('roda').innerHTML=R.map(r=>`<li><span>${en?'With':'Com'} ${r[0]}</span><strong>${r[1]}</strong><span>${en?'and you win':'e você ganha'} ${r[2]}</span></li>`).join('');
+}
+$('lingua').onclick=()=>{en=!en;try{localStorage.setItem('lingua',en?'en':'pt')}catch{} texto()};
+try{const s=localStorage.getItem('lingua');en=s?s==='en':!/^pt/i.test(navigator.language)}catch{}
+
+const c=$('tela'),g=c.getContext('2d'),v=document.createElement('video'),foto=new Image();
+v.muted=true;v.loop=true;v.playsInline=true;v.preload='auto';
+function pinta(){
+  const s=v.readyState>1?v:foto; if(s===foto&&!foto.naturalWidth)return;
+  const x=Math.round($('corte').value*7.2);
+  g.drawImage(s,720,0,720,540,0,0,720,540);
+  if(x)g.drawImage(s,0,0,x,540,0,0,x,540);
+  g.fillStyle='#fff';g.fillRect(x-2,0,4,540);g.fillStyle='#f5822a';g.fillRect(x-15,250,30,40);g.fillStyle='#fff';g.fillRect(x-7,260,3,20);g.fillRect(x+4,260,3,20);
+}
+function quadro(){pinta();if(run)requestAnimationFrame(quadro)}
+function toca(){if(run)v.play().then(()=>requestAnimationFrame(quadro)).catch(e=>{if(e.name!=='AbortError'){run=false;texto();pinta()}});else{v.pause();pinta()}}
+function cena(n){foto.src=`midia/${n}.jpg`;v.src=`midia/${n}.mp4`;toca()}
+foto.onload=pinta;v.onloadeddata=pinta;$('corte').oninput=pinta;
+$('cenas').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x===b));cena(b.dataset.v)};
+$('pausa').onclick=()=>{run=!run;texto();toca()};
+texto();cena('cidade');
+}
+</script>
+</body>
+</html>
