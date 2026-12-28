@@ -11,6 +11,13 @@
 <meta property="og:url" content="https://tooremi.com.br/">
 <meta property="og:image" content="https://tooremi.com.br/marca/capa.png">
 <meta name="theme-color" content="#17161c">
+<link rel="canonical" href="https://tooremi.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://tooremi.com.br/">
+<link rel="alternate" hreflang="en" href="https://tooremi.com.br/en/">
+<script>
+// quem escolheu inglês, ou navega em outra língua, vai para /en/
+if(document.documentElement.lang!=='en')try{const s=localStorage.getItem('lingua');if(s?s==='en':!/^pt/i.test(navigator.language)&&!/bot/i.test(navigator.userAgent))location.replace('en/'+location.hash)}catch{}
+</script>
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
 <link rel="stylesheet" href="estilo.css">
@@ -33,14 +40,13 @@ h1 img{width:100%}
 .proximo{display:flex;align-items:center;gap:clamp(18px,3vw,40px);margin-top:20px;padding:24px clamp(20px,3vw,40px) 32px;background:var(--laranja);color:#1f1206;border-radius:20px;box-shadow:inset 0 -9px #0003}
 .proximo img{width:112px;flex:none}
 .proximo p{margin-top:6px}
-.nomes{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:20px;overflow:hidden}
-.nomes li{padding:26px 20px 34px;box-shadow:inset 0 -10px #0003;text-align:center}
-.nomes b{display:block;font:400 clamp(50px,6.6vw,84px)/1 "Lilita One","Arial Black",sans-serif}
-.nomes img{height:138px;margin:12px auto 14px}
-.nomes p{margin:4px auto 0;line-height:1.35}
+.topo{display:flex;gap:10px}
+.idiomas{display:flex;border-radius:11px;overflow:hidden;background:#3b3846;box-shadow:inset 0 -5px #0004}
+nav .idiomas a[lang]{display:grid;place-items:center;min-width:46px;min-height:46px;padding:6px 8px 10px;font-size:15px;font-weight:700}
+nav .idiomas a[lang][aria-current]{background:var(--manteiga);color:var(--preto);box-shadow:inset 0 -5px #0004}
 .redes{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
-@media(max-width:900px){.palco{grid-template-columns:1fr 1fr}.palco>div:nth-child(2){grid-column:1/-1;grid-row:1}.par{margin-top:0}.destaque{grid-template-columns:minmax(0,1fr)}.nomes{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.fala p{font-size:18px}.proximo{align-items:start}.proximo img{width:78px}.nomes li{padding:20px 12px 28px}.nomes img{height:104px}}
+@media(max-width:900px){nav a.sec{display:none}.palco{grid-template-columns:1fr 1fr}.palco>div:nth-child(2){grid-column:1/-1;grid-row:1}.par{margin-top:0}.destaque{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.topo{order:3;width:100%}nav .topo .btn{flex:auto;white-space:nowrap;justify-content:center;font-size:16px;min-height:46px}.fala p{font-size:18px}.proximo{align-items:start}.proximo img{width:78px}}
 </style>
 </head>
 <body>
@@ -48,9 +54,9 @@ h1 img{width:100%}
 <nav>
 <a class="logo" href="#inicio"><img src="marca/icone.png" alt="" width="44" height="44">Tooremi</a>
 <a class="sec" href="#projetos" data-en="Projects">Projetos</a>
-<a class="sec" href="#nome" data-en="The name">O nome</a>
 <a class="sec" href="#redes" data-en="Follow">Redes</a>
-<button id="lingua" class="line" type="button" lang="en">English</button>
+<div class="topo"><a class="btn line" href="https://discord.gg/wTfRJDFnGS">Discord</a><a class="btn go" href="https://buymeacoffee.com/tooremi">Buy me a coffee</a></div>
+<div class="idiomas" role="group" aria-label="Idioma"><a href="./" lang="pt-BR" aria-current="page">PT</a><a href="en/" lang="en">EN</a></div>
 </nav>
 <div class="palco" id="inicio">
 <div class="par"><img src="marca/toy.svg" alt="Toy"><img src="marca/noob.svg" alt="Noob"></div>
@@ -75,17 +81,7 @@ h1 img{width:100%}
 <div><h3 data-en="Our own games">Joguinhos nossos</h3><p data-en="Games created from scratch are on the way. When the first one can be played, it shows up here.">Jogos criados do zero estão a caminho. Quando o primeiro der para jogar, ele aparece aqui.</p></div></article>
 </div></section>
 
-<section class="band claro" id="nome"><div class="in">
-<h2 data-en="Four dogs hide in the name">Tem quatro cachorros escondidos no nome</h2>
-<ul class="nomes">
-<li style="background:#2a2933;color:#fff8e4"><b>TO</b><img src="marca/toy.svg" alt=""><h3>Toy</h3><p data-en="Black and white fox terrier mutt. A bit cross.">Fox paulistinha vira-lata. Meio bravo.</p></li>
-<li style="background:#ffc928"><b>O</b><img src="marca/noob.svg" alt=""><h3>Noob</h3><p data-en="Golden retriever. Happy.">Golden. Feliz.</p></li>
-<li style="background:#f5822a"><b>RE</b><img src="marca/rex.svg" alt=""><h3>Rex</h3><p data-en="Beagle. Grumpy.">Beagle. Ranzinza.</p></li>
-<li style="background:#fbe7a1"><b>MI</b><img src="marca/mike.svg" alt=""><h3>Mike</h3><p data-en="Yellow labrador. Happy too.">Labrador. Feliz também.</p></li>
-</ul>
-</div></section>
-
-<section class="band" id="apoiar"><div class="in">
+<section class="band claro" id="apoiar"><div class="in">
 <h2 data-en="Want to support Tooremi?">Quer apoiar a Tooremi?</h2>
 <p data-en="A coffee helps pay for the hours behind our own games. It does not buy the fan mod, which is free for everyone.">Um café ajuda a pagar as horas dos nossos jogos próprios. Ele não compra o mod de fã, que é grátis para todo mundo.</p>
 <div class="acts"><a class="btn go" href="https://buymeacoffee.com/tooremi">Buy me a coffee</a></div>
@@ -105,11 +101,10 @@ h1 img{width:100%}
 </div></footer>
 <script>
 {
-let en=false;const T=[...document.querySelectorAll('[data-en]')],b=document.getElementById('lingua'),v=document.getElementById('v');
-T.forEach(e=>e.dataset.pt=e.textContent);
-const texto=()=>{document.documentElement.lang=en?'en':'pt-BR';T.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);b.textContent=en?'Português':'English';b.lang=en?'pt-BR':'en'};
-try{const s=localStorage.getItem('lingua');en=s?s==='en':!/^pt/i.test(navigator.language)}catch{}
-b.onclick=()=>{en=!en;try{localStorage.setItem('lingua',en?'en':'pt')}catch{}texto()};texto();
+const v=document.getElementById('v'),guarda=l=>{try{localStorage.setItem('lingua',l)}catch{}};
+document.querySelectorAll('.idiomas a').forEach(a=>a.addEventListener('click',()=>guarda(a.lang==='en'?'en':'pt')));
+// a página do projeto abre na mesma língua
+document.querySelector('.destaque a').addEventListener('click',()=>guarda(document.documentElement.lang==='en'?'en':'pt'));
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)v.controls=true;
 else new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{v.controls=true}):v.pause(),{threshold:.3}).observe(v);
 }

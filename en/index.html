@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tooremi: little games made by 16 paws</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Tooremi is a tiny studio making little games of every kind.">
+<meta property="og:title" content="Tooremi, made by 16 paws">
+<meta property="og:description" content="A tiny studio making little games of every kind.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tooremi.com.br/en/">
+<meta property="og:image" content="https://tooremi.com.br/marca/capa.png">
+<meta name="theme-color" content="#17161c">
+<link rel="canonical" href="https://tooremi.com.br/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://tooremi.com.br/">
+<link rel="alternate" hreflang="en" href="https://tooremi.com.br/en/">
+<script>
+// quem escolheu inglês, ou navega em outra língua, vai para /en/
+if(document.documentElement.lang!=='en')try{const s=localStorage.getItem('lingua');if(s?s==='en':!/^pt/i.test(navigator.language)&&!/bot/i.test(navigator.userAgent))location.replace('en/'+location.hash)}catch{}
+</script>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="../estilo.css">
+<style>
+.capa{padding-top:0;overflow:hidden}
+.palco{display:grid;grid-template-columns:1fr minmax(0,620px) 1fr;gap:clamp(12px,2.5vw,36px);align-items:center;padding:clamp(28px,5vw,64px) 0 0;text-align:center}
+.par{display:flex;gap:4px;justify-content:center;align-items:end;margin-top:34px}
+.par img{width:min(50%,122px)}
+.par img:first-child{transform:rotate(-3deg)}.par img:last-child{transform:rotate(3deg)}
+h1 img{width:100%}
+.palco .mao{font-size:clamp(34px,4.6vw,56px);margin:2px 0 0;max-width:none}
+.fala{text-align:center;margin-top:22px}
+.fala p{font-size:20px;margin:0 auto}
+.fala .acts{justify-content:center}
+.destaque{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);margin-top:32px;background:var(--bloco);border-radius:20px;overflow:hidden;box-shadow:inset 0 -9px #0006}
+.destaque video{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+.destaque>div{padding:clamp(22px,3vw,40px) clamp(20px,3vw,40px) clamp(32px,3.6vw,48px);align-self:center}
+.destaque h3{font-size:clamp(28px,3vw,37px)}
+.fase{color:var(--amarelo);font-weight:700;margin:0 0 8px}
+.proximo{display:flex;align-items:center;gap:clamp(18px,3vw,40px);margin-top:20px;padding:24px clamp(20px,3vw,40px) 32px;background:var(--laranja);color:#1f1206;border-radius:20px;box-shadow:inset 0 -9px #0003}
+.proximo img{width:112px;flex:none}
+.proximo p{margin-top:6px}
+.topo{display:flex;gap:10px}
+.idiomas{display:flex;border-radius:11px;overflow:hidden;background:#3b3846;box-shadow:inset 0 -5px #0004}
+nav .idiomas a[lang]{display:grid;place-items:center;min-width:46px;min-height:46px;padding:6px 8px 10px;font-size:15px;font-weight:700}
+nav .idiomas a[lang][aria-current]{background:var(--manteiga);color:var(--preto);box-shadow:inset 0 -5px #0004}
+.redes{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+@media(max-width:900px){nav a.sec{display:none}.palco{grid-template-columns:1fr 1fr}.palco>div:nth-child(2){grid-column:1/-1;grid-row:1}.par{margin-top:0}.destaque{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.topo{order:3;width:100%}nav .topo .btn{flex:auto;white-space:nowrap;justify-content:center;font-size:16px;min-height:46px}.fala p{font-size:18px}.proximo{align-items:start}.proximo img{width:78px}}
+</style>
+</head>
+<body>
+<header class="muro band capa"><div class="in">
+<nav>
+<a class="logo" href="#inicio"><img src="../marca/icone.png" alt="" width="44" height="44">Tooremi</a>
+<a class="sec" href="#projetos">Projects</a>
+<a class="sec" href="#redes">Follow</a>
+<div class="topo"><a class="btn line" href="https://discord.gg/wTfRJDFnGS">Discord</a><a class="btn go" href="https://buymeacoffee.com/tooremi">Buy me a coffee</a></div>
+<div class="idiomas" role="group" aria-label="Language"><a href="../" lang="pt-BR">PT</a><a href="./" lang="en" aria-current="page">EN</a></div>
+</nav>
+<div class="palco" id="inicio">
+<div class="par"><img src="../marca/toy.svg" alt="Toy"><img src="../marca/noob.svg" alt="Noob"></div>
+<div><h1><img src="../marca/logo.svg" alt="Tooremi" width="750" height="210"></h1><p class="mao">made by 16 paws</p></div>
+<div class="par"><img src="../marca/rex.svg" alt="Rex"><img src="../marca/mike.svg" alt="Mike"></div>
+</div>
+<div class="fala"><p>Tooremi is a tiny studio making little games of every kind.</p>
+<div class="acts"><a class="btn go" href="#projetos">See the projects</a></div></div>
+</div></header>
+
+<main>
+<section class="band" id="projetos"><div class="in">
+<h2>What we are making</h2>
+<article class="destaque">
+<video id="v" muted loop playsinline preload="metadata" poster="../digimon/midia/chefe.jpg" src="../digimon/midia/chefe.mp4" aria-label="Digimon World 2003"></video>
+<div><p class="fase">Fan mod, in testing</p>
+<h3>Digimon World 2003 Remastered</h3>
+<p>The PlayStation classic on PC, with HD maps, a crest that picks your partner and duels against Mega bosses.</p>
+<div class="acts"><a class="btn go" href="../digimon/">Open the project page</a></div></div>
+</article>
+<article class="proximo"><img src="../marca/rex.svg" alt="">
+<div><h3>Our own games</h3><p>Games created from scratch are on the way. When the first one can be played, it shows up here.</p></div></article>
+</div></section>
+
+<section class="band claro" id="apoiar"><div class="in">
+<h2>Want to support Tooremi?</h2>
+<p>A coffee helps pay for the hours behind our own games. It does not buy the fan mod, which is free for everyone.</p>
+<div class="acts"><a class="btn go" href="https://buymeacoffee.com/tooremi">Buy me a coffee</a></div>
+</div></section>
+</main>
+
+<footer class="muro band" id="redes"><div class="in">
+<h2>Follow along</h2>
+<ul class="redes">
+<li><a class="btn" href="https://discord.gg/wTfRJDFnGS">Discord</a></li>
+<li><a class="btn" href="https://www.youtube.com/@tooremi">YouTube</a></li>
+<li><a class="btn" href="https://tooremi.itch.io/">itch.io</a></li>
+<li><a class="btn" href="https://www.instagram.com/tooremi_/">Instagram</a></li>
+<li><a class="btn" href="https://www.tiktok.com/@tooremi_">TikTok</a></li>
+<li><a class="btn" href="https://x.com/tooremi_">Twitter</a></li>
+</ul>
+</div></footer>
+<script>
+{
+const v=document.getElementById('v'),guarda=l=>{try{localStorage.setItem('lingua',l)}catch{}};
+document.querySelectorAll('.idiomas a').forEach(a=>a.addEventListener('click',()=>guarda(a.lang==='en'?'en':'pt')));
+// a página do projeto abre na mesma língua
+document.querySelector('.destaque a').addEventListener('click',()=>guarda(document.documentElement.lang==='en'?'en':'pt'));
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)v.controls=true;
+else new IntersectionObserver(([e])=>e.isIntersecting?v.play().catch(()=>{v.controls=true}):v.pause(),{threshold:.3}).observe(v);
+}
+</script>
+</body>
+</html>
