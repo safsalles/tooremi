@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Privacidade e cookies, Tooremi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="O que o site da Tooremi conta sobre as visitas e como mudar a sua escolha.">
+<meta name="theme-color" content="#17161c">
+<link rel="canonical" href="https://tooremi.com.br/privacidade/">
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="../estilo.css">
+<style>main h2{margin-top:44px;font-size:32px}main h2:first-child{margin-top:0}</style>
+<script src="../medidor.js" defer></script>
+</head>
+<body>
+<header class="muro band" style="padding-top:0"><div class="in">
+<nav>
+<a class="logo" href="../"><img src="../marca/icone.png" alt="" width="44" height="44">Tooremi</a>
+<button id="lingua" class="line" type="button" lang="en">English</button>
+</nav>
+<h1 style="margin-top:32px" data-en="Privacy and cookies">Privacidade e cookies</h1>
+</div></header>
+<main class="band"><div class="in">
+<h2 data-en="What we count">O que a gente conta</h2>
+<p data-en="If you accept, we use Google Analytics to learn how many people visit, which pages they open, which links they click, which site they came from, and roughly where they are and what kind of device they use. We do not ask for your name or email, and we do not use this for ads.">Se você aceitar, usamos o Google Analytics para saber quantas pessoas visitam, quais páginas abrem, em quais links clicam, de que site vieram, mais ou menos de onde são e que tipo de aparelho usam. Não pedimos seu nome nem e-mail e não usamos isso para anúncios.</p>
+<h2 data-en="If you decline">Se você recusar</h2>
+<p data-en="Google Analytics is not loaded and your visit is not counted. The whole site works the same.">O Google Analytics não é carregado e a sua visita não é contada. O site funciona igualzinho.</p>
+<h2 data-en="Cookies and what stays in your browser">Cookies e o que fica no seu navegador</h2>
+<p data-en="Google Analytics uses cookies whose names start with _ga, only after you accept. Your browser also keeps your language and your answer to this notice, and that is not sent to us.">O Google Analytics usa cookies com nomes que começam com _ga, só depois do seu aceite. O seu navegador também guarda a língua escolhida e a sua resposta a este aviso, e isso não é enviado para a gente.</p>
+<h2 data-en="Who else receives data">Quem mais recebe dados</h2>
+<p><span data-en="Google processes the visit data, possibly outside Brazil, as explained in">O Google processa os dados das visitas, talvez fora do Brasil, como explica em</span> <a href="https://policies.google.com/technologies/partner-sites" data-en="how Google uses information from sites">como o Google usa informações de sites</a>. <span data-en="The site is hosted on GitHub Pages and its fonts come from Google Fonts, so both receive your IP address to deliver the page. Discord, Buy Me a Coffee and the social networks have their own rules.">O site fica no GitHub Pages e as letras vêm do Google Fonts, então os dois recebem o seu endereço IP para entregar a página. O Discord, o Buy Me a Coffee e as redes sociais têm regras próprias.</span></p>
+<h2 data-en="Changed your mind?">Mudou de ideia?</h2>
+<p data-en="You can change your answer at any time. If you decline, we stop counting and delete the Google Analytics cookies from this site.">Você pode mudar a resposta quando quiser. Se recusar, a gente para de contar e apaga os cookies do Google Analytics deste site.</p>
+<div class="acts"><button id="mudar-cookies" class="go" type="button" data-en="Change my answer">Mudar minha resposta</button></div>
+<h2 data-en="Talk to us">Fale com a gente</h2>
+<p><span data-en="Questions or requests about your data? Find Tooremi on">Dúvidas ou pedidos sobre os seus dados? Chame a Tooremi no</span> <a href="https://discord.gg/wTfRJDFnGS">Discord</a>.</p>
+</div></main>
+<footer class="band muro"><div class="in"><p class="mao" data-en="Tooremi, made by 16 paws">Tooremi, feito a 16 patas</p></div></footer>
+<script>
+{
+const T=[...document.querySelectorAll('[data-en]')],b=document.getElementById('lingua');T.forEach(e=>e.dataset.pt=e.textContent);
+let en=false;try{const s=localStorage.getItem('lingua');en=s?s==='en':!/^pt/i.test(navigator.language)}catch{}
+const titulo=document.title;
+function texto(){document.documentElement.lang=en?'en':'pt-BR';document.title=en?'Privacy and cookies, Tooremi':titulo;T.forEach(e=>e.textContent=en?e.dataset.en:e.dataset.pt);b.textContent=en?'Português':'English';b.lang=en?'pt-BR':'en'}
+b.onclick=()=>{en=!en;try{localStorage.setItem('lingua',en?'en':'pt')}catch{}texto()};
+texto();
+}
+</script>
+</body>
+</html>
