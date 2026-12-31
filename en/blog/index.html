@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tooremi dev blog</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="What Tooremi did each day.">
+<meta property="og:title" content="Tooremi dev blog">
+<meta property="og:description" content="What Tooremi did each day.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tooremi.com.br/en/blog/">
+<meta property="og:image" content="https://tooremi.com.br/marca/capa.png">
+<meta name="theme-color" content="#17161c">
+<link rel="canonical" href="https://tooremi.com.br/en/blog/">
+<link rel="alternate" hreflang="pt-BR" href="https://tooremi.com.br/blog/">
+<link rel="alternate" hreflang="en" href="https://tooremi.com.br/en/blog/">
+<script>
+// quem escolheu inglês, ou navega em outra língua, vai para /en/blog/
+if(document.documentElement.lang!=='en')try{const s=localStorage.getItem('lingua');if(s?s==='en':!/^pt/i.test(navigator.language)&&!/bot/i.test(navigator.userAgent))location.replace('../en/blog/'+location.hash)}catch{}
+</script>
+<link rel="icon" href="../../favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="../../estilo.css">
+<style>
+.capa{padding-top:0;padding-bottom:clamp(36px,5vw,60px)}
+.capa h1{margin-top:clamp(24px,4vw,48px)}
+.capa h1+p{font-size:19px}
+article{display:grid;grid-template-columns:96px minmax(0,760px);gap:clamp(20px,4vw,56px);justify-content:center;padding:clamp(36px,5vw,60px) 0;border-top:1px solid var(--linha);scroll-margin-top:12px}
+article:first-child{border:0;padding-top:0}
+article:last-child{padding-bottom:0}
+article>.dia{position:sticky;top:20px;align-self:start}
+article h2{font-size:clamp(29px,3.4vw,40px)}
+article ul{margin:20px 0 0;padding:0;list-style:none}
+article li{padding:10px 0;border-top:1px solid var(--linha)}
+.foto{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin-top:22px;background:var(--bloco)}
+figure{margin:0}figcaption{margin-top:8px;font-size:15px;color:var(--suave)}
+.antes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.antes img{width:100%;height:auto;border-radius:12px}
+.versoes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+.versoes img{width:100%;height:auto;border-radius:10px}
+.brasoes{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-top:22px;padding:20px;background:var(--bloco);border-radius:16px}
+.brasoes img{width:100%;height:auto}
+.nota{font-size:15px;color:var(--suave)}
+@media(max-width:700px){article{grid-template-columns:minmax(0,1fr);gap:16px}article>.dia{position:static;justify-self:start}.versoes{grid-template-columns:repeat(3,1fr)}.brasoes{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:360px){nav .btn{display:none}}
+</style>
+</head>
+<body>
+<header class="muro band capa"><div class="in">
+<nav>
+<a class="logo" href="../"><img src="../../marca/icone.png" alt="" width="44" height="44">Tooremi</a>
+<a class="sec" href="../#projetos">Projects</a>
+<a class="sec" href="../#redes">Follow</a>
+<a class="btn line" href="https://discord.gg/wTfRJDFnGS">Discord</a>
+<div class="idiomas" role="group" aria-label="Language"><a href="../../blog/" lang="pt-BR">PT</a><a href="./" lang="en" aria-current="page">EN</a></div>
+</nav>
+<h1>Dev blog</h1>
+<p>What we did each day, newest first. The Digimon mod is still in testing and has not been released.</p>
+</div></header>
+
+<main class="band"><div class="in">
+<article id="2026-12-30">
+<a class="dia" href="#2026-12-30"><time datetime="2026-12-30"><b>30</b>Dec</time></a>
+<div>
+<h2>A new look for Terriermon</h2>
+<p>The Terriermon that walks around the map was redrawn. It took more than 50 rounds of review over three days, with red marks all over the drawings, to get to this one. We use AI tools, but we don't settle for the first result, and we are learning pixel art along the way.</p>
+<div class="versoes"><figure><img src="../../blog/terriermon-1.webp" width="301" height="305" loading="lazy" alt=""><figcaption>Dec 27</figcaption></figure><figure><img src="../../blog/terriermon-2.webp" width="301" height="305" loading="lazy" alt=""><figcaption>Dec 28</figcaption></figure><figure><img src="../../blog/terriermon-3.webp" width="301" height="305" loading="lazy" alt=""><figcaption>Dec 29</figcaption></figure><figure><img src="../../blog/terriermon-4.webp" width="301" height="305" loading="lazy" alt=""><figcaption>Dec 30, morning</figcaption></figure><figure><img src="../../blog/terriermon-5.webp" width="301" height="305" loading="lazy" alt=""><figcaption>Dec 30, night</figcaption></figure></div>
+<ul><li>Terriermon, Betamon and Hagurumon have new art on the map and in the menu.</li><li>We checked all 1,629 story speech bubbles and adjusted the ones that could run off the screen in Portuguese.</li><li>The final battle and the scene after the credits were played in Portuguese from start to finish.</li><li>Still to do: in Portuguese, the lines of the 12 duels are swapped. That is the next fix.</li></ul>
+<div class="acts"><a class="btn go" href="https://youtu.be/u65UGZw0YV8">Watch the video (in Portuguese)</a></div>
+</div>
+</article>
+<article id="2026-12-29">
+<a class="dia" href="#2026-12-29"><time datetime="2026-12-29"><b>29</b>Dec</time></a>
+<div>
+<h2>The game speaks Portuguese</h2>
+<p>More than 10,000 lines translated into Brazilian Portuguese: story, menus, battles, cards and the launcher. Attack names stay in English. The other languages are still there.</p>
+<img class="foto" src="../../blog/portugues.webp" width="1280" height="720" loading="lazy" alt="Hagurumon, Terriermon and Betamon in pixel art, with a speech bubble in Portuguese">
+<ul><li>The story scenes alone have 2,520 lines.</li><li>We played battles, digivolution, bosses and a card duel in Portuguese and fixed the lines that came out wrong.</li><li>We started redrawing Betamon and Hagurumon, with the colors and outlines of the game's original pixel art.</li></ul>
+</div>
+</article>
+<article id="2026-12-28">
+<a class="dia" href="#2026-12-28"><time datetime="2026-12-28"><b>28</b>Dec</time></a>
+<div>
+<h2>Training without crashing</h2>
+<p>Terriermon, Betamon and Hagurumon crashed the game during training, and DemiDevimon turned invisible when punching. Now all four have their own animations in the 12 training sessions. We ran 48 tests, all the way to the end.</p>
+<ul><li>We pulled about 7,200 of the game's lines into a spreadsheet to start the translation.</li><li>This site got an English version.</li></ul>
+</div>
+</article>
+<article id="2026-12-27">
+<a class="dia" href="#2026-12-27"><time datetime="2026-12-27"><b>27</b>Dec</time></a>
+<div>
+<h2>Tooremi is born, Terriermon arrives</h2>
+<p>The logo, the social pages, this site, the Discord and the first video all came out in one day. In the mod, Terriermon became a partner, with his own attacks. He digivolves into Gargomon and Rapidmon, who were not playable in the original.</p>
+<video class="foto" muted loop playsinline preload="none" poster="../../digimon/midia/chefe.jpg" src="../../digimon/midia/chefe.mp4" aria-label="Duel against a Mega boss"></video>
+<ul><li>The 11 duel bosses now show up on the map in their Mega forms, each at its own size.</li><li>Leveling up now shows a golden card.</li><li>Characters who had gone silent talk again.</li><li>A DemiDevimon attack that came from the wrong spot was fixed.</li></ul>
+<p class="nota">Adapted 3D models, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: <a href="https://sketchfab.com/3d-models/cinder-the-gargomon-d03cbbc84deb469ca48b54e5ad119df4">Cinder the Gargomon</a>, by donmcdonough, and <a href="https://sketchfab.com/3d-models/digimon-rapidmon-6761033b8e2146d880096e3c901f18d4">Rapidmon</a>, by kishi.</p>
+</div>
+</article>
+<article id="2026-12-26">
+<a class="dia" href="#2026-12-26"><time datetime="2026-12-26"><b>26</b>Dec</time></a>
+<div>
+<h2>Room for more partners</h2>
+<p>The original game has eight partners. We opened three new slots, and DemiDevimon was the first one finished: battle, attack, digivolution, menus and save.</p>
+<div class="brasoes" role="group" aria-label="The eight crests that are not secret"><img src="../../digimon/midia/coragem.webp" loading="lazy" alt="Courage"><img src="../../digimon/midia/amizade.webp" loading="lazy" alt="Friendship"><img src="../../digimon/midia/amor.webp" loading="lazy" alt="Love"><img src="../../digimon/midia/conhecimento.webp" loading="lazy" alt="Knowledge"><img src="../../digimon/midia/sinceridade.webp" loading="lazy" alt="Sincerity"><img src="../../digimon/midia/confianca.webp" loading="lazy" alt="Reliability"><img src="../../digimon/midia/esperanca.webp" loading="lazy" alt="Hope"><img src="../../digimon/midia/luz.webp" loading="lazy" alt="Light"></div>
+<ul><li>We changed which partners some crests call.</li><li>We designed the DNA duels: a wheel that says who can challenge whom, with bosses in their Mega forms.</li><li>A save made before the new slots still opened fine.</li></ul>
+</div>
+</article>
+<article id="2026-12-25">
+<a class="dia" href="#2026-12-25"><time datetime="2026-12-25"><b>25</b>Dec</time></a>
+<div>
+<h2>Crests, digivice and HD battles</h2>
+<p>A personality test now picks your crest and your first partner, and the menu opens inside the digivice. When you beat a wild Digimon, it turns into data and gets absorbed.</p>
+<video class="foto" muted loop playsinline preload="none" poster="../../digimon/midia/dados.jpg" src="../../digimon/midia/dados.mp4" aria-label="A wild Digimon turning into data"></video>
+<ul><li>HD battles: better textures and shapes on 247 Digimon models, plus 55 battle backgrounds.</li><li>On our first HD try, the characters looked like melted chocolate. We threw it out and did all 168 in finer pixels.</li><li>You start with a single Digimon, and the EXP is the original one.</li><li>The game crashed in the first battle. Fixed.</li></ul>
+</div>
+</article>
+<article id="2026-12-24">
+<a class="dia" href="#2026-12-24"><time datetime="2026-12-24"><b>24</b>Dec</time></a>
+<div>
+<h2>The first room in HD</h2>
+<p>It all started with a single place, the Asuka inn. It looked good, so the whole city came next. In the end, all 237 maps were in HD, opened and checked one by one.</p>
+<div class="antes"><figure><img src="../../blog/rua-original.webp" width="900" height="595" loading="lazy" alt=""><figcaption>Original</figcaption></figure><figure><img src="../../blog/rua-hd.webp" width="900" height="595" loading="lazy" alt=""><figcaption>In HD</figcaption></figure></div>
+<ul><li>The loose objects around the maps were redone in HD too.</li><li>You can adjust the volume, speed up the game, and save or load instantly.</li></ul>
+</div>
+</article>
+</div></main>
+
+<footer class="band muro"><div class="in">
+<p class="mao">Tooremi, made by 16 paws</p>
+<p>The Digimon mod is a fan project with no ties to Bandai, Bandai Namco or Toei Animation, and not endorsed by them. Digimon and Digimon World belong to their owners.</p>
+<p>Built on <a href="https://github.com/Feerdus95/dw3-native-port">dw3-native-port</a>, by Feerdus95, and <a href="https://github.com/ReGame-Labs/dw3_decomp">dw3_decomp</a>, by ReGame-Labs.</p>
+<div class="acts"><a class="btn" href="../">Back to the home page</a></div>
+</div></footer>
+<script>
+{
+document.querySelectorAll('.idiomas a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lingua',a.lang==='en'?'en':'pt')}catch{}}));
+const vs=document.querySelectorAll('video');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)vs.forEach(v=>v.controls=true);
+else{const o=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:i})=>i?v.play().catch(()=>{v.controls=true}):v.pause()),{threshold:.3});vs.forEach(v=>o.observe(v))}
+}
+</script>
+</body>
+</html>

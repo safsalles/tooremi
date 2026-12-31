@@ -22,6 +22,7 @@ troca('<link rel="canonical" href="https://tooremi.com.br/">', '<link rel="canon
 troca('aria-label="Idioma"', 'aria-label="Language"')
 troca('href="../en/" lang="en"', 'href="./" lang="en" aria-current="page"')
 troca('href=".././" lang="pt-BR" aria-current="page"', 'href="../" lang="pt-BR"')
+troca('href="../blog/', 'href="blog/')  # o blog tem versão própria em en/blog/
 pathlib.Path('en').mkdir(exist_ok=True)
 pathlib.Path('en/index.html').write_text(pagina, encoding='utf-8', newline='\n')
 print('en/index.html pronto,', n, 'textos')

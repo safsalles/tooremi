@@ -27,6 +27,13 @@ nav a:not(.logo):not(.btn):hover{text-decoration:underline;text-decoration-color
 .btn:hover,button:hover{transform:translateY(-2px)}.btn:active,button:active{transform:translateY(1px)}
 .go{background:var(--amarelo)}
 .line{background:#3b3846;color:var(--creme)}
+.idiomas{display:flex;border-radius:11px;overflow:hidden;background:#3b3846;box-shadow:inset 0 -5px #0004}
+nav .idiomas a[lang]{display:grid;place-items:center;min-width:46px;min-height:46px;padding:6px 8px 10px;font-size:15px;font-weight:700}
+nav .idiomas a[lang][aria-current]{background:var(--manteiga);color:var(--preto);box-shadow:inset 0 -5px #0004}
+/* data do dev blog, em bloquinho */
+.dia{display:grid;justify-items:center;width:78px;flex:none;padding:10px 6px 14px;border-radius:13px;background:var(--amarelo);color:var(--preto);box-shadow:inset 0 -6px #0004;text-decoration:none;font-size:15px;font-weight:700;line-height:1.1}
+.dia time{display:grid;justify-items:center}
+.dia b{font:400 34px/1 "Lilita One","Arial Black",sans-serif}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 footer{font-size:15px;border-top:1px solid var(--linha)}
 footer p{max-width:86ch;color:var(--suave)}

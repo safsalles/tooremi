@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<title>{{titulo}}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{desc}}">
+<meta property="og:title" content="{{titulo}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tooremi.com.br/{{url}}">
+<meta property="og:image" content="https://tooremi.com.br/marca/capa.png">
+<meta name="theme-color" content="#17161c">
+<link rel="canonical" href="https://tooremi.com.br/{{url}}">
+<link rel="alternate" hreflang="pt-BR" href="https://tooremi.com.br/blog/">
+<link rel="alternate" hreflang="en" href="https://tooremi.com.br/en/blog/">
+<script>
+// quem escolheu inglês, ou navega em outra língua, vai para /en/blog/
+if(document.documentElement.lang!=='en')try{const s=localStorage.getItem('lingua');if(s?s==='en':!/^pt/i.test(navigator.language)&&!/bot/i.test(navigator.userAgent))location.replace('../en/blog/'+location.hash)}catch{}
+</script>
+<link rel="icon" href="{{raiz}}favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gochi+Hand&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="{{raiz}}estilo.css">
+<style>
+.capa{padding-top:0;padding-bottom:clamp(36px,5vw,60px)}
+.capa h1{margin-top:clamp(24px,4vw,48px)}
+.capa h1+p{font-size:19px}
+article{display:grid;grid-template-columns:96px minmax(0,760px);gap:clamp(20px,4vw,56px);justify-content:center;padding:clamp(36px,5vw,60px) 0;border-top:1px solid var(--linha);scroll-margin-top:12px}
+article:first-child{border:0;padding-top:0}
+article:last-child{padding-bottom:0}
+article>.dia{position:sticky;top:20px;align-self:start}
+article h2{font-size:clamp(29px,3.4vw,40px)}
+article ul{margin:20px 0 0;padding:0;list-style:none}
+article li{padding:10px 0;border-top:1px solid var(--linha)}
+.foto{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin-top:22px;background:var(--bloco)}
+figure{margin:0}figcaption{margin-top:8px;font-size:15px;color:var(--suave)}
+.antes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.antes img{width:100%;height:auto;border-radius:12px}
+.versoes{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+.versoes img{width:100%;height:auto;border-radius:10px}
+.brasoes{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-top:22px;padding:20px;background:var(--bloco);border-radius:16px}
+.brasoes img{width:100%;height:auto}
+.nota{font-size:15px;color:var(--suave)}
+@media(max-width:700px){article{grid-template-columns:minmax(0,1fr);gap:16px}article>.dia{position:static;justify-self:start}.versoes{grid-template-columns:repeat(3,1fr)}.brasoes{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:360px){nav .btn{display:none}}
+</style>
+</head>
+<body>
+<header class="muro band capa"><div class="in">
+<nav>
+<a class="logo" href="../"><img src="{{raiz}}marca/icone.png" alt="" width="44" height="44">Tooremi</a>
+<a class="sec" href="../#projetos">{{proj}}</a>
+<a class="sec" href="../#redes">{{redes}}</a>
+<a class="btn line" href="https://discord.gg/wTfRJDFnGS">Discord</a>
+<div class="idiomas" role="group" aria-label="{{idioma}}">{{pt}}{{en}}</div>
+</nav>
+<h1>Dev blog</h1>
+<p>{{intro}}</p>
+</div></header>
+
+<main class="band"><div class="in">
+{{entradas}}
+</div></main>
+
+<footer class="band muro"><div class="in">
+<p class="mao">{{mao}}</p>
+<p>{{aviso}}</p>
+<p>{{base}}</p>
+<div class="acts"><a class="btn" href="../">{{volta}}</a></div>
+</div></footer>
+<script>
+{
+document.querySelectorAll('.idiomas a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lingua',a.lang==='en'?'en':'pt')}catch{}}));
+const vs=document.querySelectorAll('video');
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)vs.forEach(v=>v.controls=true);
+else{const o=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:i})=>i?v.play().catch(()=>{v.controls=true}):v.pause()),{threshold:.3});vs.forEach(v=>o.observe(v))}
+}
+</script>
+</body>
+</html>
